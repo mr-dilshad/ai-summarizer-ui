@@ -4,3 +4,6 @@ Setup:
 npm install lucide-react
 npm run dev
 
+Backend:
+https://github.com/mr-dilshad/ai-summarizer
+
